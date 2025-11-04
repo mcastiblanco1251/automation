@@ -314,12 +314,12 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("### 🔑 Configuración")
     st.info("✅ API Key configurada desde variables de entorno")
-    st.success(f"🤖 Modelo activo: Gemini 1.5 Pro")
+    st.success(f"🤖 Modelo activo:")
     
     if st.button("🗑️ Limpiar historial de chat"):
         st.session_state.messages = [st.session_state.messages[0]]
         st.rerun()
     
     st.markdown("---")
-    st.markdown("**Powered by SAINECO**")
+    #st.markdown("**Powered by SAINECO**")
     st.caption("Desarrollado by SAINECO")
